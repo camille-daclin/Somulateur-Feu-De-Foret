@@ -9,7 +9,7 @@ Projet réalisé dans le cadre d'un mini-projet universitaire.
 
 | Menu | Simulation |
 |------|------------|
-| ![Menu](Capture_application_(menu).png) | ![Simulation](Capture_application.png) |
+| ![Menu](Capture%20application%20(menu).png) | ![Simulation](Capture%20application.png) |
 
 ---
 
